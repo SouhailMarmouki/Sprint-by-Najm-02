@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-foret: #233d2d;
+  --color-lime: #65a30d;
+  --color-sky: #b9e8fa;
+  --color-papier: #f7f8f5;
+  --color-encre: #202020;
+  --color-muted: #5d695f;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-papier);
+    color: var(--color-encre);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
